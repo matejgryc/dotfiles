@@ -30,6 +30,8 @@ vim.pack.add({
   {src = "https://github.com/folke/twilight.nvim"},
   {src = "https://github.com/hachy/cmdpalette.nvim"},
   {src = "https://github.com/forest-nvim/maple.nvim"},
+  {src = "https://github.com/chomosuke/typst-preview.nvim"},
+  {src = "https://github.com/saghen/blink.cmp", version = "v1.10.0"},
 })
 
 local function setup(module)
@@ -39,25 +41,27 @@ local function setup(module)
   end
 end
 
-vim.cmd.colorscheme("oxocarbon")
+-- vim.cmd.colorscheme("oxocarbon")
 setup("plugins.gitsigns")
 setup("plugins.indent-blankline")
 setup("plugins.lspconfig")
 setup("plugins.mason")
-setup("plugins.mini.pick")
+-- setup("plugins.mini.pick")
 setup("plugins.nvim-tree")
 setup("plugins.nvim-treesitter")
 setup("plugins.oil")
 setup("plugins.which-key")
-setup("plugins.opencode")
+-- setup("plugins.opencode")
 setup("plugins.bufferline")
 -- setup("plugins.cmp")
 require("plugins.packs")
-require("plugins.tiny-cmdline")
+setup("plugins.tiny-cmdline")
 require("plugins.neoscroll")
 setup("plugins.smear-cursor")
 setup("plugins.leap")
-setup("plugins.zen-mode")
-setup("plugins.twilight")
-setup("plugins.cmdpalette")
-setup("plugins.maple")
+-- setup("plugins.zen-mode")
+-- setup("plugins.twilight")
+-- setup("plugins.cmdpalette")
+-- setup("plugins.maple")
+setup("plugins.typst-preview")
+setup("plugins.blink-cmp")

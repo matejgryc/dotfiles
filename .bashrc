@@ -83,8 +83,13 @@ export PATH="$PATH:$HOME/nvim/bin/"
 
 eval "$(zoxide init --cmd cd bash)"
 
+bind '"\C-l": "ls\n"'
+
 # opencode
 export PATH=/home/mgryc/.opencode/bin:$PATH
 # export GPG_TTY=$(tty)
 export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/bin:$PATH"
+
+# Pi
+export PATH="/home/mgryc/.local/share/pi-node/node-v22.23.1-linux-x64/bin:$PATH"

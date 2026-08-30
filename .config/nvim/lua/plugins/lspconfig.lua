@@ -65,9 +65,19 @@ vim.lsp.config("lua_ls", {
   },
 })
 
+vim.lsp.config("tinymist", {
+  root_markers = {
+    "main.typ",
+    ".git",
+  },
+  cmd = { "tinymist", "lsp" },
+})
+
+
 vim.lsp.enable({
   -- "clangd",
   "pyright",
   -- "rust_analyzer",
   "lua_ls",
+  "tinymist",
 })
